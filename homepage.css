@@ -1,0 +1,76 @@
+body {
+    background-color: #f8f9fa; 
+    color: #343a40; 
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    background-color: #003366; 
+    padding-top: 5px; 
+    padding-bottom: 5px;
+}
+
+.navbar-brand img {
+    border-radius: 50%; 
+    height: 50px;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280, 123, 255, 0.5%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.dropdown-menu {
+    background-color: #00509e; 
+}
+
+.dropdown-item {
+color: #ffffff; 
+}
+
+.dropdown-item:hover {
+    background-color: #003366; 
+}
+
+h1,
+h2 {
+    color: #003366; 
+    margin-bottom: 20px;
+}
+
+p {
+    color: #343a40; 
+    line-height: 1.6;
+}
+
+input[type="search"],
+textarea {
+    width: 100%;
+    border: 1px solid #003366;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #003366; 
+    color: #ffffff;
+}
+
+footer {
+    background-color: #003366; 
+    color: #ffffff; 
+    padding: 10px 0; 
+    text-align: center; 
+    margin-top: auto; 
+}
+
+footer h5 {
+    margin-bottom: 10px; 
+}
+
+footer p {
+    color: #ffffff;
+}

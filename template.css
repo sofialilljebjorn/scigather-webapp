@@ -1,0 +1,102 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0f1f3d; /* Dark blue background */
+    color: #656565; /* White text */
+    line-height: 1.6;
+}
+
+/* Header styles */
+header {
+    background-color: #001f4d; /* Dark blue header */
+    padding: 10px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+    color: #ffffff; /* White header text */
+}
+
+/* Navigation styles */
+.navbar {
+    background-color: #003366; /* Dark blue navbar */
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: #ffffff; /* White navbar text */
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.navbar-nav {
+    list-style-type: none;
+    display: flex;
+}
+
+.navbar-nav li {
+    margin-right: 20px;
+}
+
+.navbar-nav li a {
+    color: #ffffff; /* White navbar link text */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav li a:hover {
+    color: #66ccff; /* Light blue on hover */
+}
+
+/* Main content container */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color:#ededeb; /* Dark background for content */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.container h2 {
+    color: #66ccff; /* Light blue heading */
+    margin-bottom: 20px;
+}
+
+.container p {
+    color: #656565; /* White paragraph text */
+}
+
+/* Footer styles */
+footer {
+    background-color: #001f4d; /* Dark blue footer */
+    color: #ffffff; /* White footer text */
+    text-align: center;
+    padding: 20px 0;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+footer a {
+    color: #ffffff; /* White footer link text */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #66ccff; /* Light blue on hover */
+}
+

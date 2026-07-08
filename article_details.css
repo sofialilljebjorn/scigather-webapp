@@ -1,0 +1,165 @@
+body {
+    background-color: #f8f9fa; 
+    color: #343a40; 
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.page-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.navbar {
+    background-color: #003366; 
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand img {
+    border-radius: 50%; 
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.1);
+}
+
+.navbar-toggler {
+    background: none;
+    border: none;
+}
+
+.navbar-toggler-icon {
+    width: 30px;
+    height: 30px;
+    display: block;
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280, 123, 255, 0.5%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    transition: transform 0.3s ease;
+}
+
+.navbar-toggler-icon:hover {
+    transform: rotate(90deg);
+}
+
+.dropdown-menu {
+    background-color: #00509e; 
+    padding: 10px 0;
+    display: none;
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown-item {
+    color: #ffffff; 
+    padding: 10px 20px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #003366; 
+}
+
+h2 {
+    color: #003366; 
+    margin-bottom: 20px;
+    transition: color 0.3s ease;
+}
+
+p {
+    color: #343a40;
+    line-height: 1.6;
+    transition: color 0.3s ease;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid #003366; 
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    transition: border-color 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #00509e;
+}
+
+input[type="checkbox"] {
+    margin-left: 10px;
+}
+
+button {
+    background-color: #003366; 
+    color: #ffffff; 
+    border: none; 
+    padding: 10px 20px; 
+    margin-top: 10px; 
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #00509e; 
+    transform: scale(1.05);
+}
+
+.container {
+    flex: 1;
+    padding: 20px 0;
+    animation: fadeIn 1s ease-in-out;
+}
+
+footer {
+    background-color: #003366; 
+    color: #ffffff; 
+    text-align: center; 
+    padding: 10px 0;
+    margin-top: auto;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+footer .row {
+    margin: 0; 
+}
+
+footer .col-sm-6 {
+    padding: 5px 0; 
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #00509e;
+}
+
+footer p {
+    color: #ffffff;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
